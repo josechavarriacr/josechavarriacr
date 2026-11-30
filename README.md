@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 I'm Jose Chavarria aka Rafa, a Software Architect & Full Stack Developer with a passion for programming and free software.
 
 - 🔭 I’m currently working on a regional open software project. 
-- 💬 Ask me about Soffware Architect Strategy 
+- 💬 Ask me about Software Architect Strategy 
 
 ![Profile views](https://gpvc.arturio.dev/josechavarriacr)  
 
