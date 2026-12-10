@@ -36,10 +36,4 @@ Most of my recent production work (2021–2026) in **regional banking, mobile ba
 
 ---
 
-### Connect With Me
 
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/josechavarriacr/)
-[[https://img.shields.io/badge/Email-chavarria.j4r%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white]](mailto:chavarria.j4r@gmail.com)
-[[https://img.shields.io/badge/GitHub-josechavarriacr-181717?style=flat-square&logo=github&logoColor=white]](https://github.com/josechavarriacr)
-
-[https://github-readme-stats.vercel.app/api?username=josechavarriacr&show_icons=true&hide_border=true]
